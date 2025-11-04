@@ -1,0 +1,12 @@
+{
+  "id": "mangadex",
+  "name": "MangaDex",
+  "description": "MangaDex manga provider for Seanime - access manga directly from mangadex.org using the official API",
+  "manifestURI": "https://raw.githubusercontent.com/Ari-03/mangadex-extension/refs/heads/main/mangadex.json",
+  "version": "0.0.1",
+  "author": "ari___",
+  "type": "manga-provider",
+  "language": "typescript",
+  "lang": "en",
+  "payloadURI": "https://raw.githubusercontent.com/Ari-03/mangadex-extension/refs/heads/main/provider.ts"
+}
